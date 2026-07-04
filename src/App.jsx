@@ -2,7 +2,7 @@ import { useState } from "react";
 import { FaBars, FaTimes } from "react-icons/fa";
 import { motion } from "framer-motion";
 import "./App.css";
-import myPhoto from "./assets/aakash.jpeg";
+import myPhoto from "./assets/Aakash.jpeg";
 
 const sectionAnim = {
   initial: { opacity: 0, y: 25 },
